@@ -1,8 +1,8 @@
 # grid-route-solver
 
 [![make.fun](https://make.fun/badge/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900.svg)](https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900)
-[![Rank](https://make.fun/badge/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900/rosswell716/grid-route-solver/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900)
-[![Reward](https://make.fun/badge/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900/rosswell716/grid-route-solver/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900)
+[![Rank](https://make.fun/badge/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900/Rosswell716/grid-route-solver/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900)
+[![Reward](https://make.fun/badge/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900/Rosswell716/grid-route-solver/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900)
 
 Exact minimum-cost 4-directional grid route solver in pure Python 3.13 standard library for the [Clean & Fast Weighted Grid Route Challenge](https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900).
 
